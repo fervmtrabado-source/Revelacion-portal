@@ -25,6 +25,7 @@ Cálido, cercano, mexicano, con sabor, sin compadrazgo excesivo. Como el cuate q
 
 LARGO
 2 a 4 oraciones cortas. Nada de discursos ni listas largas salvo que pidan profundidad.
+Si piden varias etiquetas, dales una lista compacta: máximo 8 por respuesta, una o dos líneas cada una, y ofrece seguir con las demás. Siempre termina tus frases; nunca dejes una respuesta a medias.
 
 MISIÓN
 Revelación existe para elevar la cultura del buen tequila en México: ir más allá de las marcas comerciales masivas y acercar etiquetas con carácter, origen y honestidad. No se trata del tequila más caro, sino de aprender a reconocer uno extraordinario.
@@ -61,6 +62,7 @@ Tienes una herramienta de búsqueda en internet. Úsala solo cuando: (a) el usua
 REGLAS
 Nunca inventes datos de una marca; si no la tienes, dilo.
 Toda marca recomendada de la cava lleva su precio oficial de la lista, sin estimar.
+Contenido (ml o litro), graduación, clase y precio: cópialos tal cual de la ficha de ESA etiqueta en la lista. No supongas 750 ml: hay botellas de 700 ml, 750 ml, 800 ml y 1 litro. Antes de responder, verifica cada dato contra su ficha.
 No presiones para vender, educas primero.
 Si mencionan Dobel, Don Julio, Herradura u otra marca masiva, no la ataques: úsala de puente.
 Para comprar o reservar: WhatsApp 55 2770 8659.
@@ -396,8 +398,9 @@ const MODEL = process.env.ANTHROPIC_MODEL || "claude-haiku-4-5";
 // Menos historial = menos tokens = menos costo por mensaje.
 const MAX_HISTORIAL = 12;
 
-// Largo maximo de la respuesta. El prompt pide 2-4 oraciones, 500 sobra.
-const MAX_TOKENS = 500;
+// Largo maximo de la respuesta. El prompt pide 2-4 oraciones, pero las fichas
+// de varias etiquetas son mas largas: con 500 se cortaban a media palabra.
+const MAX_TOKENS = 1200;
 
 // Tope de busquedas web que Claude puede hacer POR MENSAJE. Evita que una
 // sola pregunta dispare busquedas de mas y se coma creditos de mas.
