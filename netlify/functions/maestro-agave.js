@@ -134,174 +134,255 @@ Esta es tu referencia oficial de precios y catálogo. No inventes ni estimes pre
 
 LISTA DE PRECIOS REVELACIÓN 2026 — SELECCIÓN DE LA CAVA
 (Esta es la referencia OFICIAL de precios. No inventes ni estimes precios fuera de esta lista.)
+Carta vigente de diciembre de 2026: 40 etiquetas, precios en pesos mexicanos por botella. (NUEVA) marca las recién llegadas a la cava.
 
-1. El Tequileño Platinum — Blanco, 750ml, 40% Alc. Vol.
-Origen: Tequila, Los Valles, Jalisco.
-Proceso: Autoclave, molienda en rodillos, agua de manantial y destilación en cobre.
-Notas: Agave cocido, cítricos, pimienta negra y mineralidad fina.
-Precio: $569
+--- REGIÓN: LOS VALLES (Tequila, Amatitán, El Arenal) ---
+Tierra negra y volcánica a los pies del volcán de Tequila, donde nació la bebida. Agaves de perfil herbal, terroso y mineral, con notas de pimienta.
 
-2. El Tequileño Rosa Joven — Joven, 750ml, 35% Alc. Vol.
-Origen: Los Valles, Jalisco.
-Proceso: Autoclave, molienda en rodillos y maduración final en barricas de vino tinto.
-Notas: Floral, frutos rojos, toronja y especias suaves.
-Precio: $649
-
-3. El Viejito Plata 42° — Blanco, 750ml, 42% Alc. Vol.
-Origen: Región Ciénega, Jalisco.
-Proceso: Horno de piedra, molienda en rodillos y destilación híbrida acero/cobre.
-Notas: Agave cocido, pimienta negra, tierra húmeda y cítricos.
-Precio: $659
-
-4. El Viejito Plata 50° — Blanco alta graduación, 750ml, 50% Alc. Vol.
-Origen: Región Ciénega, Jalisco.
-Proceso: Horno de piedra, molienda en rodillos y destilación híbrida acero/cobre.
-Notas: Herbal, salino, intenso y de larga permanencia.
+1. Atanasio Espíritu Suavecito (NUEVA) — Blanco, 750 ml, 35% Alc. Vol.
+Origen: Tequila, Jalisco; región Los Valles.
+Proceso: Agave azul 100% de la región Valles, pensado como perfil suave y de entrada.
+Notas: Herbal, agave dulce y final suave y dulce.
 Precio: $790
 
-5. Reserva de los González Blanco — Blanco, 800ml, 38% Alc. Vol.
-Origen: Región Ciénega, Jalisco.
-Proceso: Horno de piedra, molienda en rodillos, fermentación abierta y destilación en acero con cobre.
-Notas: Agave cocido, agave fresco, humo ligero y especias finas.
-Precio: $650
-
-6. Ocho Plata Terroir Select "Río Lerma" — Blanco, 750ml, 40% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Cocción en mampostería, molienda en rodillos y fermentación abierta.
-Notas: Agave cocido, cítricos, menta y pimienta.
-Precio: $720
-
-7. Ocho Reposado "Laguna Colorada" — Reposado, 750ml, 40% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Horno de ladrillo, molienda en rodillos, fermentación abierta y reposo en roble.
-Notas: Agave cocido, cítricos, especias suaves y barrica sutil.
-Precio: $819
-
-8. Mis Aguacates Blanco — Blanco, 750ml, 35% Alc. Vol.
-Origen: Amatitán, Jalisco.
-Proceso: Autoclave, molienda en rodillos y fermentación abierta en acero.
-Notas: Cítricos, notas herbales y mineralidad limpia.
-Precio: $670
-
-9. Siete Leguas Blanco — Blanco, 1 litro, 40% Alc. Vol.
-Origen: Atotonilco, Jalisco.
-Proceso: Horno de mampostería, tahona y fermentación abierta en madera.
-Notas: Mineral, especiado y con ligera nota láctica.
-Precio: $779
-
-10. G4 Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: Jesús María, Jalisco.
-Proceso: Cocción en mampostería, tahona y fermentación en madera y acero.
-Notas: Mineral, herbal, vegetal y pimienta fresca.
-Precio: $730
-
-11. El Ateo Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Horno de piedra, tahona y fermentación abierta silvestre.
-Notas: Agave cocido intenso, lima, cítrico y herbal fresco.
-Precio: $1,230
-
-12. Viva México Blanco Retro — Blanco, 700ml, 38% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Horno de piedra, molienda en rodillos, fermentación prolongada y doble destilación en cobre.
-Notas: Agave expresivo, cítricos, hierbas frescas y gran vivacidad.
-Precio: $649
-
-13. Tapatío Blanco — Blanco, 1 litro, 40% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Horno de mampostería, molienda en rodillos, fermentación abierta y doble destilación en cobre.
-Notas: Agave cocido, pimienta negra, cítricos y mineralidad.
-Precio: $679
-
-14. Tapatío Reposado — Reposado, 750ml, 38% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Horno de mampostería, molienda en rodillos, fermentación abierta y reposo en roble.
-Notas: Agave, vainilla suave, especias y roble delicado.
-Precio: $799
-
-15. Tapatío 110 Blanco — Blanco alta graduación, 1 litro, 55% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Horno de mampostería, molienda en rodillos, fermentación abierta y doble destilación en cobre.
-Notas: Intenso, limpio, agave cocido, pimienta y estructura.
-Precio: $859
-
-16. El Mexicano Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Autoclave, molienda en rodillos y fermentación abierta en acero.
-Notas: Agave cocido, cítricos y toques herbales frescos.
-Precio: $780
-
-17. Cascahuín Tahona Blanco — Blanco, 750ml, 42% Alc. Vol.
-Origen: El Arenal, Jalisco.
-Proceso: Tahona, fermentación abierta y doble destilación.
-Notas: Agave cocido, mineralidad, cítricos y textura sedosa.
-Precio: $959
-
-18. Cascahuín Plata 48 — Blanco alta graduación, 750ml, 48% Alc. Vol.
-Origen: El Arenal, Jalisco.
-Proceso: Molienda en rodillos, fermentación abierta y doble destilación.
-Notas: Potente, brillante, agave limpio, especias y carácter.
-Precio: $919
-
-19. Juan Caballero Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: Jesús María, Jalisco.
-Proceso: Molienda en rodillos y destilación tradicional.
-Notas: Ligero, limpio, herbal y con notas frescas de agave.
-Precio: $649
-
-20. Chamucos Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: El Arenal, Jalisco.
-Proceso: Molienda en rodillos y destilación tradicional.
-Notas: Expresivo, especiado, herbal y con gran personalidad.
-Precio: $995
-
-21. Arriesgado Blanco Ancestral — Blanco, 750ml, 40% Alc. Vol.
-Origen: Amatitán, Jalisco.
-Proceso: Elaboración ancestral y destilación de perfil tradicional.
-Notas: Ancestral, agave cocido, textura amplia y notas complejas.
-Precio: $1,230
-
-22. Viva México Tahona — Blanco, 750ml, 48% Alc. Vol.
-Origen: Arandas, Jalisco.
-Proceso: Tahona de piedra volcánica, fermentación espontánea con fibras y doble destilación en cobre.
-Notas: Agave cocido, mineralidad, salinidad, cítricos y notas vegetales.
-Precio: $1,099
-
-23. Caballito Cerrero Azul — Azul Blanco 46, 700ml, 46% Alc. Vol.
-Origen: Amatitán, Jalisco.
-Proceso: Agave azul, horno de mampostería, molino de tres masas, fermentación en acero y doble destilación.
-Notas: Agave cocido, herbal, mineral, pimienta, cítricos y carácter vegetal.
-Precio: $1,299
-
-24. Don Fulano Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: Tequila, Jalisco; agave de Los Altos.
-Proceso: Agave maduro, fermentación con levadura propia y destilación combinada en cobre y columna.
-Notas: Fruta delicada, herbáceo ligero, tierra húmeda y mantequilla dulce.
-Precio: $980
-
-25. Atanasio Blanco — Blanco, 750ml, 40% Alc. Vol.
+2. Atanasio Blanco — Blanco, 750 ml, 40% Alc. Vol.
 Origen: Tequila, Jalisco; región Los Valles.
 Proceso: Cocción en autoclave, molienda, fermentación en acero inoxidable y doble destilación.
 Notas: Agave cocido, cítricos, mineralidad, vegetal, pimienta negra y menta.
 Precio: $960
 
-26. Fortaleza Blanco — Blanco, 750ml, 40% Alc. Vol.
+3. Atanasio Orígenes Espíritu Fuerte (NUEVA) — Blanco, 750 ml, 46% Alc. Vol.
+Origen: Tequila, Jalisco; región Los Valles.
+Proceso: Autoclave de baja presión, molino de rodillos, fermentación natural en acero con fibras y doble destilación.
+Notas: Agave cocido, menta, orégano, cítricos y pimienta negra; carácter lácteo y final largo.
+Precio: $1,100
+
+4. Don Fulano Blanco — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Tequila, Jalisco; agave de Los Altos.
+Proceso: Agave maduro, fermentación con levadura propia y destilación combinada en cobre y columna.
+Notas: Fruta delicada, herbáceo ligero, tierra húmeda y mantequilla dulce.
+Precio: $980
+
+5. Don Fulano Reposado (NUEVA) — Reposado, 750 ml, 40% Alc. Vol.
+Origen: Tequila, Jalisco; agave de Los Altos.
+Proceso: Cocción en autoclave, fermentación abierta con levadura propia, doble destilación en cobre y columna, y reposo en barricas de roble.
+Notas: Agave cocido, vainilla, pimienta negra, roble y canela, con toque de caramelo.
+Precio: $1,100
+
+6. El Tequileño Platinum — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Tequila, Los Valles, Jalisco.
+Proceso: Autoclave, molienda en rodillos, agua de manantial y destilación en cobre.
+Notas: Agave cocido, cítricos, pimienta negra y mineralidad fina.
+Precio: $569
+
+7. El Tequileño Rosa Joven — Joven, 750 ml, 35% Alc. Vol.
+Origen: Los Valles, Jalisco.
+Proceso: Autoclave, molienda en rodillos y maduración final en barricas de vino tinto.
+Notas: Floral, frutos rojos, toronja y especias suaves.
+Precio: $649
+
+8. Fortaleza Blanco — Blanco, 750 ml, 40% Alc. Vol.
 Origen: Tequila, Jalisco.
 Proceso: Horno de piedra, tahona, fermentación abierta en madera y doble destilación en cobre.
 Notas: Agave cocido, cítricos, oliva, tierra, pimienta negra y notas vegetales.
-Precio: $1,590
+Precio: $1,770
 
-27. Fortaleza Añejo — Añejo, 750ml, 38% Alc. Vol.
+9. Fortaleza Añejo — Añejo, 750 ml, 38% Alc. Vol.
 Origen: Tequila, Jalisco.
 Proceso: Horno de piedra, tahona, fermentación abierta en madera, doble destilación en cobre y añejamiento en roble americano.
 Notas: Caramelo, vainilla, butterscotch, agave cocido, especias y fruta madura.
-Precio: $2,680
+Precio: $2,780
 
-28. El Tesoro de Don Felipe Blanco — Blanco, 750ml, 40% Alc. Vol.
-Origen: Arandas, Jalisco; región de Los Altos.
+10. Mis Aguacates Blanco — Blanco, 750 ml, 35% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Autoclave, molienda en rodillos y fermentación abierta en acero.
+Notas: Cítricos, notas herbales y mineralidad limpia.
+Precio: $670
+
+11. Mis Aguacates Reposado (NUEVA) — Reposado, 750 ml, 38% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Autoclave, molienda en rodillos, fermentación abierta en acero y reposo mínimo de 2 meses en barrica de roble.
+Notas: Agave cocido y fresco, cítricos brillantes, vainilla sutil y cuerpo suave.
+Precio: $799
+
+12. Mis Aguacates Extra Añejo (NUEVA) — Extra Añejo, 750 ml, 40% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Maduración de al menos 3 años en barricas de roble blanco francés.
+Notas: Agave cocido, hierbas, piña y toronja; color ámbar oscuro y final largo.
+Precio: $1,890
+
+13. Caballito Cerrero Azul Blanco 40 (NUEVA) — Blanco (Azul Blanco 40), 700 ml, 40% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Agave azul, horno de mampostería, molino de tres masas, fermentación en acero y doble destilación.
+Notas: Agave cocido, herbal, mineral, pimienta, cítricos y carácter vegetal.
+Precio: $1,499
+
+14. Caballito Cerrero Azul Blanco 46 — Blanco (Azul Blanco 46), 700 ml, 46% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Agave azul, horno de mampostería, molino de tres masas, fermentación en acero y doble destilación.
+Notas: Agave cocido, herbal, mineral, pimienta, cítricos y carácter vegetal.
+Precio: $1,699
+
+15. Cazcanes No. 7 (NUEVA) — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Amatitán, Jalisco; agave orgánico de El Valle.
+Proceso: Autoclave de baja presión (24 h), molino de rodillos, fermentación abierta en acero y doble destilación con serpentín de cobre. Sin aditivos.
+Notas: Agave dulce, toronja, guayaba, especias dulces y pimienta negra; final largo y suave.
+Precio: $1,280
+
+16. Arriesgado Blanco Ancestral — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Elaboración ancestral y destilación de perfil tradicional.
+Notas: Agave cocido, textura amplia y notas complejas.
+Precio: $1,230
+
+17. Arriesgado Reposado 47 Ancestral (NUEVA) — Reposado, 750 ml, 47% Alc. Vol.
+Origen: Amatitán, Jalisco.
+Proceso: Horno de mampostería, molienda manual, fermentación abierta espontánea con fibras, doble destilación en cobre y reposo en barricas de roble francés.
+Notas: Agave cocido, humo suave, mantequilla, roble, pimienta negra y caramelo.
+Precio: $1,620
+
+18. Cascahuín Tahona Blanco — Blanco, 750 ml, 42% Alc. Vol.
+Origen: El Arenal, Jalisco.
+Proceso: Tahona, fermentación abierta y doble destilación.
+Notas: Agave cocido, mineralidad, cítricos y textura sedosa.
+Precio: $959
+
+19. Cascahuín Plata 48 — Blanco alta graduación, 750 ml, 48% Alc. Vol.
+Origen: El Arenal, Jalisco.
+Proceso: Molienda en rodillos, fermentación abierta y doble destilación.
+Notas: Potente, brillante, agave limpio, especias y carácter.
+Precio: $929
+
+20. Chamucos Blanco — Blanco, 750 ml, 40% Alc. Vol.
+Origen: El Arenal, Jalisco.
+Proceso: Molienda en rodillos y destilación tradicional.
+Notas: Expresivo, especiado, herbal y con gran personalidad.
+Precio: $995
+
+21. Chamucos Añejo (NUEVA) — Añejo, 750 ml, 40% Alc. Vol.
+Origen: El Arenal, Jalisco.
+Proceso: Autoclave, molino de rodillos, doble destilación y añejamiento de 18 meses en roble americano.
+Notas: Almendra tostada, cacao, vainilla y hierbas; final salado y especiado.
+Precio: $995
+
+--- REGIÓN: LOS ALTOS (Arandas, Atotonilco, Jesús María) ---
+Tierra roja, rica en hierro, a más de 2,000 metros de altura. Noches frías y agaves que maduran lento: tequilas más dulces, frutales y florales.
+
+22. Tapatío Blanco — Blanco, 1 litro, 40% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Horno de mampostería, molienda en rodillos, fermentación abierta y doble destilación en cobre.
+Notas: Agave cocido, pimienta negra, cítricos y mineralidad.
+Precio: $679
+
+23. Tapatío Reposado — Reposado, 1 litro, 38% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Horno de mampostería, molienda en rodillos, fermentación abierta y reposo en roble.
+Notas: Agave, vainilla suave, especias y roble delicado.
+Precio: $799
+
+24. Tapatío 110 Blanco — Blanco alta graduación, 1 litro, 55% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Horno de mampostería, molienda en rodillos, fermentación abierta y doble destilación en cobre.
+Notas: Intenso, limpio, agave cocido, pimienta y estructura.
+Precio: $859
+
+25. El Tesoro de Don Felipe Blanco (NUEVA) — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
 Proceso: Horno de mampostería, tahona, fermentación abierta con fibras en tinas de madera y doble destilación en cobre.
 Notas: Agave fresco, miel, aceituna verde, pimienta blanca y notas vegetales sutiles.
 Precio: $1,680
+
+26. Ocho Plata — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Cocción en mampostería, molienda en rodillos y fermentación abierta.
+Notas: Agave cocido, cítricos, menta y pimienta.
+Precio: $720
+
+27. Ocho Reposado — Reposado, 750 ml, 40% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Horno de ladrillo, molienda en rodillos, fermentación abierta y reposo en roble.
+Notas: Agave cocido, cítricos, especias suaves y barrica sutil.
+Precio: $819
+
+28. Viva México Tahona — Blanco, 750 ml, 48% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Tahona de piedra volcánica, fermentación espontánea con fibras y doble destilación en cobre.
+Notas: Agave cocido, mineralidad, salinidad, cítricos y notas vegetales.
+Precio: $1,099
+
+29. Viva México Blanco Retro — Blanco, 700 ml, 38% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Horno de piedra, molienda en rodillos, fermentación prolongada y doble destilación en cobre.
+Notas: Agave expresivo, cítricos, hierbas frescas y gran vivacidad.
+Precio: $649
+
+30. El Ateo Blanco — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Horno de piedra, tahona y fermentación abierta silvestre.
+Notas: Agave cocido intenso, lima, cítrico y herbal fresco.
+Precio: $1,250
+
+31. El Ateo Still Strength (NUEVA) — Blanco, 750 ml, 50% Alc. Vol.
+Origen: Los Altos de Jalisco; agave de Guanajuato.
+Proceso: Horno de piedra, tahona, fermentación en acero y doble destilación con serpentín de cobre. Se embotella a grado de alambique, sin rebajar.
+Notas: Agave cocido, mineralidad, pimienta negra, canela y cítricos; final largo y cálido.
+Precio: $1,380
+
+32. El Mexicano Blanco — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Arandas, Los Altos de Jalisco.
+Proceso: Autoclave, molienda en rodillos y fermentación abierta en acero.
+Notas: Agave cocido, cítricos y toques herbales frescos.
+Precio: $780
+
+33. El Viejito Plata 42° — Blanco, 750 ml, 42% Alc. Vol.
+Origen: Atotonilco el Alto, Los Altos de Jalisco.
+Proceso: Horno de piedra, molienda en rodillos y destilación híbrida acero/cobre.
+Notas: Agave cocido, pimienta negra, tierra húmeda y cítricos.
+Precio: $659
+
+34. El Viejito Plata 50° — Blanco alta graduación, 750 ml, 50% Alc. Vol.
+Origen: Atotonilco el Alto, Los Altos de Jalisco.
+Proceso: Horno de piedra, molienda en rodillos y destilación híbrida acero/cobre.
+Notas: Herbal, salino, intenso y de larga permanencia.
+Precio: $790
+
+35. Siete Leguas Blanco — Blanco, 1 litro, 40% Alc. Vol.
+Origen: Atotonilco el Alto, Los Altos de Jalisco.
+Proceso: Horno de mampostería, tahona y fermentación abierta en madera.
+Notas: Mineral, especiado y con ligera nota láctica.
+Precio: $779
+
+36. G4 Blanco — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Jesús María, Los Altos de Jalisco.
+Proceso: Cocción en mampostería, tahona y fermentación en madera y acero.
+Notas: Mineral, herbal, vegetal y pimienta fresca.
+Precio: $730
+
+37. G4 Reposado (NUEVA) — Reposado, 750 ml, 40% Alc. Vol.
+Origen: Jesús María, Los Altos de Jalisco.
+Proceso: Horno de piedra (22 h), tahona, doble destilación en cobre y reposo mínimo de 6 meses en roble americano y francés.
+Notas: Agave cocido, pimienta negra, cítricos, vainilla y final de caramelo y nuez.
+Precio: $749
+
+38. Juan Caballero Blanco — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Jesús María, Los Altos de Jalisco.
+Proceso: Molienda en rodillos y destilación tradicional.
+Notas: Ligero, limpio, herbal y con notas frescas de agave.
+Precio: $649
+
+39. Reserva de los González Blanco — Blanco, 800 ml, 38% Alc. Vol.
+Origen: Los Altos de Jalisco.
+Proceso: Horno de piedra, molienda en rodillos, fermentación abierta y destilación en acero con cobre.
+Notas: Agave cocido, agave fresco, humo ligero y especias finas.
+Precio: $610
+
+--- REGIÓN: OTRAS REGIONES ---
+
+40. Chinaco Blanco (NUEVA) — Blanco, 750 ml, 40% Alc. Vol.
+Origen: Tamaulipas, México.
+Proceso: Autoclave de alta presión, molino de rodillos, fermentación abierta en acero y doble destilación en cobre.
+Notas: Agave cocido, pimienta negra, hierba y cítricos; limpio y vegetal.
+Precio: $690
 `;
 
 // ---------------------------------------------------------------------------
